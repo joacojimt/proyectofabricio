@@ -1,0 +1,115 @@
+/* ===== Main > Portada (hero) y terminal ===== */
+.portada {
+  padding: 5rem 0;
+  background: linear-gradient(180deg, #ffffff 0%, var(--color-fondo-pagina) 100%);
+  min-height: calc(100vh - var(--alto-encabezado) - 36px);
+  display: flex;
+  align-items: center;
+}
+
+.portada__cuadricula {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.portada__etiqueta {
+  display: inline-block;
+  background-color: #e0f2fe;
+  color: var(--color-primario-oscuro);
+  font-size: var(--tamano-xs);
+  font-weight: var(--peso-seminegrita);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.portada__titulo {
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-3xl);
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+  color: var(--color-fondo-barra);
+}
+
+.portada__descripcion {
+  font-size: var(--tamano-lg);
+  color: var(--color-texto-suave);
+  margin-bottom: 2rem;
+}
+
+.portada__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.portada__estadisticas {
+  display: flex;
+  gap: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-borde);
+}
+
+.estadistica__valor {
+  display: block;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-xl);
+  color: var(--color-primario);
+}
+
+.estadistica__etiqueta {
+  font-size: var(--tamano-xs);
+  color: var(--color-texto-suave);
+}
+
+/* Terminal */
+.terminal {
+  background-color: var(--color-fondo-barra);
+  border-radius: var(--radio-md);
+  box-shadow: var(--sombra-md);
+  overflow: hidden;
+  border: 1px solid #334155;
+}
+
+.terminal__encabezado {
+  background-color: #1e293b;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.terminal__punto {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.terminal__punto--rojo { background-color: #ef4444; }
+.terminal__punto--amarillo { background-color: #f59e0b; }
+.terminal__punto--verde { background-color: #10b981; }
+
+.terminal__titulo {
+  margin-left: 0.5rem;
+  font-size: var(--tamano-xs);
+  color: #94a3b8;
+  font-family: monospace;
+}
+
+.terminal__cuerpo {
+  padding: 1.5rem;
+  font-family: monospace;
+  font-size: var(--tamano-sm);
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.terminal__comando { color: var(--color-primario); font-weight: bold; }
+.terminal__linea--ok { color: #38bdf8; }
+.terminal__linea--aviso { color: var(--color-acento); }
+.terminal__linea--exito { color: var(--color-exito); font-weight: bold; }

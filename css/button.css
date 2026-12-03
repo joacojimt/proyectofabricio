@@ -1,0 +1,44 @@
+/* ===== Botones ===== */
+.boton {
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-seminegrita);
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radio-sm);
+  transition: all var(--transicion-rapida);
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  font-family: var(--fuente-cuerpo);
+}
+
+.boton--primario {
+  background-color: var(--color-primario);
+  color: var(--color-texto-claro);
+}
+
+.boton--primario:hover {
+  background-color: var(--color-primario-oscuro);
+}
+
+.boton--contorno {
+  background-color: transparent;
+  color: var(--color-texto-principal);
+  border: 1px solid var(--color-borde);
+}
+
+.boton--contorno:hover {
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+}
+
+.boton--grande {
+  padding: 0.85rem 1.75rem;
+  font-size: var(--tamano-base);
+}
+
+.boton--completo {
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  font-size: var(--tamano-base);
+}

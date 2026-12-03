@@ -1,0 +1,19 @@
+/* ===== Footer ===== */
+.pie-pagina {
+  background-color: var(--color-fondo-barra);
+  color: var(--color-texto-claro);
+  padding: 1.75rem 0;
+}
+
+.pie-pagina__interior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.pie-pagina__texto {
+  font-size: var(--tamano-xs);
+  color: #94a3b8;
+}

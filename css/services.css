@@ -1,0 +1,59 @@
+/* ===== Main > Servicios ===== */
+.servicios {
+  padding: 4.5rem 0;
+  background-color: var(--color-fondo-superficie);
+  border-top: 1px solid var(--color-borde);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.servicios__cuadricula {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.tarjeta {
+  background-color: var(--color-fondo-pagina);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  padding: 1.75rem;
+  transition: transform var(--transicion-rapida), box-shadow var(--transicion-rapida);
+}
+
+.tarjeta:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-sm);
+}
+
+.tarjeta--destacada {
+  border-color: var(--color-primario);
+  background-color: #ffffff;
+}
+
+.tarjeta__insignia {
+  display: inline-block;
+  font-size: var(--tamano-xs);
+  font-weight: var(--peso-seminegrita);
+  color: var(--color-primario-oscuro);
+  background-color: #e0f2fe;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radio-sm);
+  margin-bottom: 1rem;
+}
+
+.tarjeta__insignia--acento {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.tarjeta__titulo {
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-xl);
+  color: var(--color-fondo-barra);
+  margin-bottom: 0.6rem;
+}
+
+.tarjeta__texto {
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-sm);
+}

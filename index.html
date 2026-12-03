@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechCore - Servicios Técnicos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="encabezado" id="encabezado-principal">
+    <div class="barra-superior">
+      <div class="contenedor barra-superior__interior">
+        <span class="barra-superior__estado">
+          <span class="barra-superior__punto"></span> Soporte de emergencia 24/7 disponible
+        </span>
+        <div class="barra-superior__contacto">
+          <span class="barra-superior__dato">Modalidad: Presencial y Laboratorio</span>
+          <span class="barra-superior__separador">|</span>
+          <span class="barra-superior__dato">Proyecto: TechCore</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navegacion contenedor" id="navegacion-principal" aria-label="Navegación principal">
+      <a href="#inicio" class="logo">
+        <span class="logo__icono">⚙</span>
+        <span class="logo__texto">Tech<strong class="logo__resaltado">Core</strong></span>
+      </a>
+
+      <input type="checkbox" id="interruptor-menu" class="navegacion__casilla" aria-hidden="true">
+      <label for="interruptor-menu" class="navegacion__hamburguesa" aria-label="Abrir menú">
+        <span class="navegacion__linea-hamburguesa"></span>
+        <span class="navegacion__linea-hamburguesa"></span>
+        <span class="navegacion__linea-hamburguesa"></span>
+      </label>
+
+      <div class="navegacion__menu" id="menu-navegacion">
+        <ul class="navegacion__lista">
+          <li class="navegacion__item">
+            <a href="#inicio" class="navegacion__enlace navegacion__enlace--activo">Inicio</a>
+          </li>
+          <li class="navegacion__item">
+            <a href="#servicios" class="navegacion__enlace">Servicios</a>
+          </li>
+          <li class="navegacion__item">
+            <a href="#flujo" class="navegacion__enlace">Flujo</a>
+          </li>
+          <li class="navegacion__item">
+            <a href="#solicitud" class="navegacion__enlace">Solicitud</a>
+          </li>
+        </ul>
+        <div class="navegacion__acciones">
+          <a href="#solicitud" class="boton boton--primario">Solicitar Técnico</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="principal" id="contenido-principal">
+    <section class="portada" id="inicio">
+      <div class="contenedor portada__cuadricula">
+        <div class="portada__contenido">
+          <span class="portada__etiqueta">Soporte Certificado en Hardware y Redes</span>
+          <h1 class="portada__titulo">Soluciones técnicas rápidas, transparentes y garantizadas</h1>
+          <p class="portada__descripcion">
+            Reparación especializada de equipos de cómputo, mantenimiento preventivo empresarial, configuración de servidores e infraestructura de red sin sorpresas en el presupuesto.
+          </p>
+          <div class="portada__acciones">
+            <a href="#servicios" class="boton boton--primario boton--grande">Ver Servicios</a>
+            <a href="#flujo" class="boton boton--contorno boton--grande">Ver Flujo Técnico</a>
+          </div>
+          <div class="portada__estadisticas">
+            <div class="estadistica">
+              <strong class="estadistica__valor">+1,500</strong>
+              <span class="estadistica__etiqueta">Equipos reparados</span>
+            </div>
+            <div class="estadistica">
+              <strong class="estadistica__valor">&lt; 4 hrs</strong>
+              <span class="estadistica__etiqueta">Diagnóstico exprés</span>
+            </div>
+            <div class="estadistica">
+              <strong class="estadistica__valor">90 días</strong>
+              <span class="estadistica__etiqueta">Garantía escrita</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portada__visual">
+          <div class="terminal" id="terminal-diagnostico">
+            <div class="terminal__encabezado">
+              <span class="terminal__punto terminal__punto--rojo"></span>
+              <span class="terminal__punto terminal__punto--amarillo"></span>
+              <span class="terminal__punto terminal__punto--verde"></span>
+              <span class="terminal__titulo">diagnostico_sistema.sh</span>
+            </div>
+            <div class="terminal__cuerpo">
+              <p class="terminal__linea"><span class="terminal__comando">$</span> verificando estado de hardware...</p>
+              <p class="terminal__linea terminal__linea--ok">[OK] Placa base y voltajes estables</p>
+              <p class="terminal__linea terminal__linea--aviso">[!] Temperatura CPU: 89°C (Pasta térmica seca)</p>
+              <p class="terminal__linea terminal__linea--ok">[OK] Integridad SSD NVMe: 98%</p>
+              <p class="terminal__linea"><span class="terminal__comando">$</span> aplicando mantenimiento preventivo...</p>
+              <p class="terminal__linea terminal__linea--exito">✓ Equipo optimizado y listo para entrega.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="servicios" id="servicios">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="encabezado-seccion__etiqueta">Servicios Técnicos</span>
+          <h2 class="encabezado-seccion__titulo">Áreas de soporte y mantenimiento</h2>
+          <p class="encabezado-seccion__subtitulo">
+            Revisión metódica de componentes físicos, estabilidad térmica y conectividad de red.
+          </p>
+        </div>
+
+        <div class="servicios__cuadricula">
+          <article class="tarjeta">
+            <span class="tarjeta__insignia">Hardware</span>
+            <h3 class="tarjeta__titulo">Diagnóstico de Equipos</h3>
+            <p class="tarjeta__texto">
+              Pruebas de arranque, medición de voltajes, revisión de memoria RAM, discos y detección de fallas físicas.
+            </p>
+          </article>
+
+          <article class="tarjeta tarjeta--destacada">
+            <span class="tarjeta__insignia tarjeta__insignia--acento">Preventivo</span>
+            <h3 class="tarjeta__titulo">Mantenimiento del Sistema</h3>
+            <p class="tarjeta__texto">
+              Limpieza interna, reemplazo de pasta térmica, control de temperaturas y depuración de procesos innecesarios.
+            </p>
+          </article>
+
+          <article class="tarjeta">
+            <span class="tarjeta__insignia">Redes</span>
+            <h3 class="tarjeta__titulo">Redes y Conectividad</h3>
+            <p class="tarjeta__texto">
+              Organización de cableado, configuración básica de routers y conmutadores, y pruebas de estabilidad en red local.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="proceso" id="flujo">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <span class="encabezado-seccion__etiqueta">Procedimiento</span>
+          <h2 class="encabezado-seccion__titulo">Flujo de trabajo en 3 etapas</h2>
+        </div>
+
+        <div class="proceso__lista">
+          <div class="paso">
+            <span class="paso__numero">01</span>
+            <h3 class="paso__titulo">Inspección y Pruebas</h3>
+            <p class="paso__texto">Se registra el equipo y se comprueban temperaturas, almacenamiento y estado general.</p>
+          </div>
+          <div class="paso">
+            <span class="paso__numero">02</span>
+            <h3 class="paso__titulo">Diagnóstico Claro</h3>
+            <p class="paso__texto">Se identifica el origen exacto de la falla y se define el procedimiento antes de actuar.</p>
+          </div>
+          <div class="paso">
+            <span class="paso__numero">03</span>
+            <h3 class="paso__titulo">Verificación y Entrega</h3>
+            <p class="paso__texto">Se valida el funcionamiento final del sistema con pruebas reales antes de entregarlo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solicitud" id="solicitud">
+      <div class="contenedor solicitud__cuadricula">
+        <div class="solicitud__info">
+          <span class="encabezado-seccion__etiqueta">Atención Técnica</span>
+          <h2 class="solicitud__titulo">Registra tu solicitud de revisión</h2>
+          <p class="solicitud__descripcion">
+            Completa los datos básicos del equipo y el tipo de falla para preparar el diagnóstico en laboratorio.
+          </p>
+          <ul class="solicitud__detalles">
+            <li class="solicitud__detalle">Horario de taller: Lunes a Sábado, 08:00 a 19:00</li>
+            <li class="solicitud__detalle">Entrega de orden técnica al ingresar el equipo</li>
+            <li class="solicitud__detalle">Respaldo y confidencialidad de datos garantizados</li>
+          </ul>
+
+          <div class="historial">
+            <h3 class="historial__titulo">Solicitudes guardadas</h3>
+            <ul class="historial__lista" id="lista-solicitudes"></ul>
+            <button type="button" class="boton boton--contorno" id="boton-vaciar">Vaciar historial</button>
+          </div>
+        </div>
+
+        <form class="formulario" id="formulario-solicitud" action="#solicitud" method="get">
+          <div class="formulario__grupo">
+            <label for="nombre-cliente" class="formulario__etiqueta">Nombre completo</label>
+            <input type="text" id="nombre-cliente" name="nombre" class="formulario__entrada" placeholder="Ej. Carlos Mendoza" required>
+          </div>
+
+          <div class="formulario__grupo">
+            <label for="tipo-servicio" class="formulario__etiqueta">Área de soporte</label>
+            <select id="tipo-servicio" name="servicio" class="formulario__entrada" required>
+              <option value="">Selecciona una opción</option>
+              <option value="Diagnóstico de Hardware">Diagnóstico de Hardware</option>
+              <option value="Mantenimiento Preventivo">Mantenimiento Preventivo</option>
+              <option value="Redes y Conectividad">Redes y Conectividad</option>
+            </select>
+          </div>
+
+          <div class="formulario__grupo">
+            <label for="detalle-falla" class="formulario__etiqueta">Descripción del problema</label>
+            <textarea id="detalle-falla" name="detalle" rows="3" class="formulario__entrada formulario__entrada--area" placeholder="Describe brevemente la falla del equipo..." required></textarea>
+          </div>
+
+          <button type="submit" class="boton boton--primario boton--completo">Enviar Solicitud</button>
+          <p class="formulario__mensaje" id="mensaje-formulario" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina" id="pie-principal">
+    <div class="contenedor pie-pagina__interior">
+      <div class="logo">
+        <span class="logo__icono">⚙</span>
+        <span class="logo__texto">Tech<strong class="logo__resaltado">Core</strong></span>
+      </div>
+      <p class="pie-pagina__texto">TechCore · Maquetación HTML5 y CSS3 con metodología BEM</p>
+    </div>
+  </footer>
+
+</body>
+</html>

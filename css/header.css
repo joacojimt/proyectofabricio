@@ -1,0 +1,133 @@
+/* ===== Header: encabezado, barra superior, logo y navegación ===== */
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--color-fondo-encabezado);
+  border-bottom: 1px solid var(--color-borde);
+  box-shadow: var(--sombra-sm);
+}
+
+.barra-superior {
+  background-color: var(--color-fondo-barra);
+  color: var(--color-texto-claro);
+  font-size: var(--tamano-xs);
+  padding: 0.45rem 0;
+}
+
+.barra-superior__interior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.barra-superior__estado {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: var(--peso-medio);
+}
+
+.barra-superior__punto {
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-exito);
+  border-radius: 50%;
+}
+
+.barra-superior__contacto {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.barra-superior__dato {
+  color: var(--color-texto-claro);
+}
+
+.barra-superior__separador {
+  color: var(--color-texto-suave);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-xl);
+}
+
+.logo__icono {
+  color: var(--color-primario);
+  font-size: 1.65rem;
+}
+
+.logo__resaltado {
+  color: var(--color-primario);
+  font-weight: var(--peso-negrita);
+}
+
+.navegacion {
+  height: var(--alto-encabezado);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navegacion__casilla {
+  display: none;
+}
+
+.navegacion__hamburguesa {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 19px;
+  cursor: pointer;
+}
+
+.navegacion__linea-hamburguesa {
+  width: 100%;
+  height: 2.5px;
+  background-color: var(--color-texto-principal);
+  border-radius: 2px;
+}
+
+.navegacion__menu {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navegacion__lista {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navegacion__enlace {
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-medio);
+  color: var(--color-texto-suave);
+  padding: 0.5rem 0;
+  position: relative;
+  transition: color var(--transicion-rapida);
+}
+
+.navegacion__enlace:hover,
+.navegacion__enlace--activo {
+  color: var(--color-primario);
+}
+
+.navegacion__enlace--activo::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-primario);
+}

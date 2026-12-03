@@ -1,0 +1,38 @@
+/* ===== Main > Flujo de trabajo ===== */
+.proceso {
+  padding: 4.5rem 0;
+}
+
+.proceso__lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.paso {
+  background-color: var(--color-fondo-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  padding: 1.75rem;
+}
+
+.paso__numero {
+  display: inline-block;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-xl);
+  font-weight: var(--peso-negrita);
+  color: var(--color-primario);
+  margin-bottom: 0.75rem;
+}
+
+.paso__titulo {
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-lg);
+  color: var(--color-fondo-barra);
+  margin-bottom: 0.5rem;
+}
+
+.paso__texto {
+  font-size: var(--tamano-sm);
+  color: var(--color-texto-suave);
+}

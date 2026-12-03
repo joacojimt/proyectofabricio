@@ -1,0 +1,41 @@
+/* ===== Variables globales ===== */
+:root {
+  --color-primario: #0284c7;
+  --color-primario-oscuro: #0369a1;
+  --color-acento: #f59e0b;
+  --color-exito: #10b981;
+
+  --color-fondo-encabezado: #ffffff;
+  --color-fondo-barra: #0f172a;
+  --color-fondo-pagina: #f8fafc;
+  --color-fondo-superficie: #ffffff;
+
+  --color-texto-principal: #1e293b;
+  --color-texto-suave: #64748b;
+  --color-texto-claro: #f8fafc;
+  --color-borde: #e2e8f0;
+
+  --fuente-titulos: 'Space Grotesk', sans-serif;
+  --fuente-cuerpo: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --tamano-xs: 0.75rem;
+  --tamano-sm: 0.875rem;
+  --tamano-base: 1rem;
+  --tamano-lg: 1.125rem;
+  --tamano-xl: 1.5rem;
+  --tamano-2xl: 2rem;
+  --tamano-3xl: 2.75rem;
+
+  --peso-normal: 400;
+  --peso-medio: 500;
+  --peso-seminegrita: 600;
+  --peso-negrita: 700;
+
+  --ancho-contenedor: 1200px;
+  --alto-encabezado: 76px;
+  --radio-sm: 6px;
+  --radio-md: 10px;
+  --sombra-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
+  --sombra-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+  --transicion-rapida: 0.2s ease-in-out;
+}
